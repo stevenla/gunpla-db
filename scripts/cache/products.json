@@ -20547,6 +20547,60 @@
     "series": "機動戦士ガンダム00"
   },
   {
+    "id": "5743",
+    "nameJp": "30MS オプションボディパーツ タイプMG01[カラーC]",
+    "nameEn": "30MS OPTION BODY PARTS TYPE MG01 [COLOR C]",
+    "partNo": "2836594",
+    "releaseDate": "2026-11-21",
+    "brand": "30 MINUTES LABEL",
+    "series": "30 MINUTES SISTERS"
+  },
+  {
+    "id": "5744",
+    "nameJp": "30MS オプションボディパーツ タイプ MG02[カラーA]",
+    "nameEn": "30MS OPTION BODY PARTS TYPE MG02 [COLOR A]",
+    "partNo": "2836598",
+    "releaseDate": "2026-11-21",
+    "brand": "30 MINUTES LABEL",
+    "series": "30 MINUTES SISTERS"
+  },
+  {
+    "id": "5745",
+    "nameJp": "30MF ドゥローフェンリル",
+    "nameEn": "30MF DLRO FENRIR",
+    "partNo": "2845063",
+    "releaseDate": "2026-11-21",
+    "brand": "30 MINUTES LABEL",
+    "series": "30 MINUTES FANTASY"
+  },
+  {
+    "id": "5746",
+    "nameJp": "30MS オプションボディパーツ アームパーツ＆レッグパーツS[カラーA］",
+    "nameEn": "30MS OPTION BODY PARTS ARM PARTS & LEG PARTS S [COLOR A]",
+    "partNo": "2845064",
+    "releaseDate": "2026-11-21",
+    "brand": "30 MINUTES LABEL",
+    "series": "30 MINUTES SISTERS"
+  },
+  {
+    "id": "5747",
+    "nameJp": "30MF ローザンコマンダー",
+    "nameEn": "30MF ROSAN COMMANDER",
+    "partNo": "2857405",
+    "releaseDate": "2026-11-21",
+    "brand": "30 MINUTES LABEL",
+    "series": "30 MINUTES FANTASY"
+  },
+  {
+    "id": "5748",
+    "nameJp": "30MF リーベルフォートレス",
+    "nameEn": "30MF LIBER FORTRESS",
+    "partNo": "2857406",
+    "releaseDate": "2026-11-21",
+    "brand": "30 MINUTES LABEL",
+    "series": "30 MINUTES FANTASY"
+  },
+  {
     "id": "575",
     "nameJp": "MG 1/100 RX-78-3 G-3ガンダム Ver.2.0",
     "nameEn": "MG 1/100 RX-78-3 G3 GUNDAM Ver.2.0",

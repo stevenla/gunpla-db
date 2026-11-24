@@ -13738,5 +13738,35 @@
     "nameEn": "HG New KULULU ROBO",
     "brandIconUrl": "/images/categories/1.jpeg",
     "seriesIconUrl": "/images/titles/100.jpeg"
+  },
+  "5743": {
+    "nameEn": "30MS OPTION BODY PARTS TYPE MG01 [COLOR C]",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/201.jpeg"
+  },
+  "5744": {
+    "nameEn": "30MS OPTION BODY PARTS TYPE MG02 [COLOR A]",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/201.jpeg"
+  },
+  "5745": {
+    "nameEn": "30MF DLRO FENRIR",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/200.jpeg"
+  },
+  "5746": {
+    "nameEn": "30MS OPTION BODY PARTS ARM PARTS & LEG PARTS S [COLOR A]",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/201.jpeg"
+  },
+  "5747": {
+    "nameEn": "30MF ROSAN COMMANDER",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/200.jpeg"
+  },
+  "5748": {
+    "nameEn": "30MF LIBER FORTRESS",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/200.jpeg"
   }
 }
