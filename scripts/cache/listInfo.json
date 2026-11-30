@@ -13369,6 +13369,11 @@
     "brandIconUrl": "/images/categories/1.jpeg",
     "seriesIconUrl": "/images/titles/100.jpeg"
   },
+  "5020": {
+    "nameEn": "HG New GIRORO ROBO",
+    "brandIconUrl": "/images/categories/1.jpeg",
+    "seriesIconUrl": "/images/titles/100.jpeg"
+  },
   "5023": {
     "nameEn": "MEGA SIZE MODEL 1/48 GUNDAM",
     "brandIconUrl": "/images/categories/232.jpeg",
@@ -13768,5 +13773,30 @@
     "nameEn": "30MF LIBER FORTRESS",
     "brandIconUrl": "/images/categories/166.jpeg",
     "seriesIconUrl": "/images/titles/200.jpeg"
+  },
+  "5749": {
+    "nameEn": "HG 1/144 GUNDAM ASHTARON",
+    "brandIconUrl": "/images/categories/1.jpeg",
+    "seriesIconUrl": "/images/titles/35.jpeg"
+  },
+  "5751": {
+    "nameEn": "30MM 1/144 Extended Armament Beast (EXWILD)",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/199.jpeg"
+  },
+  "5752": {
+    "nameEn": "MGSD WING GUNDAM ZERO EW[STRUCTURAL COATING/BLACK]",
+    "brandIconUrl": "/images/categories/8.jpeg",
+    "seriesIconUrl": "/images/titles/30.jpeg"
+  },
+  "5753": {
+    "nameEn": "HG 1/144 GUSTAV KARL TYPE-00 (COMMANDER)",
+    "brandIconUrl": "/images/categories/1.jpeg",
+    "seriesIconUrl": "/images/titles/17.jpeg"
+  },
+  "5754": {
+    "nameEn": "HG 1/144 HYDRA GUNDAM",
+    "brandIconUrl": "/images/categories/1.jpeg",
+    "seriesIconUrl": "/images/titles/30.jpeg"
   }
 }

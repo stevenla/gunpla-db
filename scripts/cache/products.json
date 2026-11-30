@@ -19170,6 +19170,15 @@
     "series": "機動戦士ガンダム 閃光のハサウェイ"
   },
   {
+    "id": "5020",
+    "nameJp": "HG Newギロロロボ",
+    "nameEn": "HG New GIRORO ROBO",
+    "partNo": "2825390",
+    "releaseDate": "2026-11-28",
+    "brand": "HG",
+    "series": "その他"
+  },
+  {
     "id": "5023",
     "nameJp": "1/48 メガサイズモデル ガンダム",
     "nameEn": "MEGA SIZE MODEL 1/48 GUNDAM",
@@ -20601,6 +20610,15 @@
     "series": "30 MINUTES FANTASY"
   },
   {
+    "id": "5749",
+    "nameJp": "HG 1/144 ガンダムアシュタロン",
+    "nameEn": "HG 1/144 GUNDAM ASHTARON",
+    "partNo": "2825378",
+    "releaseDate": "2026-11-28",
+    "brand": "HG",
+    "series": "機動新世紀ガンダムＸ"
+  },
+  {
     "id": "575",
     "nameJp": "MG 1/100 RX-78-3 G-3ガンダム Ver.2.0",
     "nameEn": "MG 1/100 RX-78-3 G3 GUNDAM Ver.2.0",
@@ -20608,6 +20626,42 @@
     "releaseDate": "2009-12-25",
     "brand": "MG",
     "series": "機動戦士ガンダム"
+  },
+  {
+    "id": "5751",
+    "nameJp": "30MM 1/144 エグザビースト（イクスワイルド）",
+    "nameEn": "30MM 1/144 Extended Armament Beast (EXWILD)",
+    "partNo": "2845060",
+    "releaseDate": "2026-11-28",
+    "brand": "30 MINUTES LABEL",
+    "series": "30 MINUTES MISSIONS"
+  },
+  {
+    "id": "5752",
+    "nameJp": "MGSD ウイングガンダムゼロ EW[ストラクチャルコーティング/ブラック]",
+    "nameEn": "MGSD WING GUNDAM ZERO EW[STRUCTURAL COATING/BLACK]",
+    "partNo": "2845076",
+    "releaseDate": "2026-11",
+    "brand": "MGSD",
+    "series": "新機動戦記ガンダムW"
+  },
+  {
+    "id": "5753",
+    "nameJp": "HG 1/144 グスタフ・カール００型(隊長機)",
+    "nameEn": "HG 1/144 GUSTAV KARL TYPE-00 (COMMANDER)",
+    "partNo": "2898622",
+    "releaseDate": "2026-11",
+    "brand": "HG",
+    "series": "機動戦士ガンダム 閃光のハサウェイ"
+  },
+  {
+    "id": "5754",
+    "nameJp": "HG 1/144 ハイドラガンダム",
+    "nameEn": "HG 1/144 HYDRA GUNDAM",
+    "partNo": "2845066",
+    "releaseDate": "2026-11",
+    "brand": "HG",
+    "series": "新機動戦記ガンダムW"
   },
   {
     "id": "576",
