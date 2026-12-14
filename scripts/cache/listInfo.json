@@ -13803,5 +13803,20 @@
     "nameEn": "HG 1/144 HYDRA GUNDAM",
     "brandIconUrl": "/images/categories/1.jpeg",
     "seriesIconUrl": "/images/titles/30.jpeg"
+  },
+  "5875": {
+    "nameEn": "MG 1/100 GUNDAM LIBERTY ASTRAY RED FRAME",
+    "brandIconUrl": "/images/categories/6.jpeg",
+    "seriesIconUrl": "/images/titles/67.jpeg"
+  },
+  "5876": {
+    "nameEn": "Pokémon Model Kit DIALGA",
+    "brandIconUrl": "/images/categories/199.jpeg",
+    "seriesIconUrl": "/images/titles/232.jpeg"
+  },
+  "5877": {
+    "nameEn": "GUNDAM ASSEMBLE DELUXE SET 01 [DX01]",
+    "brandIconUrl": "/images/categories/265.jpeg",
+    "seriesIconUrl": "/images/titles/19.jpeg"
   }
 }
