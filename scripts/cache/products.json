@@ -20763,6 +20763,51 @@
     "series": "機動戦士ガンダムUC"
   },
   {
+    "id": "5842",
+    "nameJp": "ハロプラ Lite ハロ [フレッシュグリーン]",
+    "nameEn": "HAROPLA Lite HARO [FRESH GREEN]",
+    "partNo": "2903376",
+    "releaseDate": "2026-12-19",
+    "brand": "その他",
+    "series": "ハロプラLite"
+  },
+  {
+    "id": "5843",
+    "nameJp": "ハロプラ Lite ハロ [フレッシュオレンジ]",
+    "nameEn": "HAROPLA Lite HARO [FRESH ORANGE]",
+    "partNo": "2903378",
+    "releaseDate": "2026-12-19",
+    "brand": "その他",
+    "series": "ハロプラLite"
+  },
+  {
+    "id": "5844",
+    "nameJp": "ハロプラ Lite ハロ[フレッシュピンク]",
+    "nameEn": "HAROPLA Lite HARO [FRESH PINK]",
+    "partNo": "2903379",
+    "releaseDate": "2026-12-19",
+    "brand": "その他",
+    "series": "ハロプラLite"
+  },
+  {
+    "id": "5845",
+    "nameJp": "ハロプラ Lite ハロ [フレッシュライトブルー]",
+    "nameEn": "HAROPLA Lite HARO [FRESH LIGHT BLUE]",
+    "partNo": "2903390",
+    "releaseDate": "2026-12-19",
+    "brand": "その他",
+    "series": "ハロプラLite"
+  },
+  {
+    "id": "5846",
+    "nameJp": "ハロプラ Lite ハロ [フレッシュクリアグリーン]",
+    "nameEn": "HAROPLA Lite HARO [FRESH CLEAR GREEN]",
+    "partNo": "2903391",
+    "releaseDate": "2026-12-19",
+    "brand": "その他",
+    "series": "ハロプラLite"
+  },
+  {
     "id": "585",
     "nameJp": "MG 1/100 RZG-95C リゼル(隊長機)",
     "nameEn": "MG 1/100 RE-ZEL COMMANDER TYPE",

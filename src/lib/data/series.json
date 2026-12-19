@@ -383,5 +383,12 @@
     "imageIndex": "235",
     "nameJp": "ポケモンプラモコレクション クイック!! Lite",
     "year": 2026
+  },
+  "ハロプラLite": {
+    "slug": "331",
+    "nameEn": "ハロプラLite",
+    "imageIndex": "331",
+    "nameJp": "ハロプラLite",
+    "year": 9999
   }
 }
