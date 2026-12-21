@@ -13843,5 +13843,35 @@
     "nameEn": "GUNDAM ASSEMBLE DELUXE SET 01 [DX01]",
     "brandIconUrl": "/images/categories/265.jpeg",
     "seriesIconUrl": "/images/titles/19.jpeg"
+  },
+  "5941": {
+    "nameEn": "30MS OPTION BODY PARTS ATELIER BASE BODY 01 [COLOR A]",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/201.jpeg"
+  },
+  "5942": {
+    "nameEn": "30MF LAND HUNTER",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/200.jpeg"
+  },
+  "5943": {
+    "nameEn": "30MM 1/144 Extended Armament Beast (EXBRAVE)",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/199.jpeg"
+  },
+  "5944": {
+    "nameEn": "30MF SUPERIOR ARCH KNIGHT",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/200.jpeg"
+  },
+  "5945": {
+    "nameEn": "30MF ITEM SHOP 6 (GOLD / SILVER OPTION)",
+    "brandIconUrl": "/images/categories/166.jpeg",
+    "seriesIconUrl": "/images/titles/200.jpeg"
+  },
+  "5946": {
+    "nameEn": "HG 1/144 MURASAME KAI(EARLY PRODUCTION TYPE)",
+    "brandIconUrl": "/images/categories/1.jpeg",
+    "seriesIconUrl": "/images/titles/364.jpeg"
   }
 }
