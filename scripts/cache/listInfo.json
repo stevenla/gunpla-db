@@ -13873,5 +13873,25 @@
     "nameEn": "HG 1/144 MURASAME KAI(EARLY PRODUCTION TYPE)",
     "brandIconUrl": "/images/categories/1.jpeg",
     "seriesIconUrl": "/images/titles/364.jpeg"
+  },
+  "6007": {
+    "nameEn": "",
+    "brandIconUrl": "/images/categories/6.jpeg",
+    "seriesIconUrl": "/images/titles/18.jpeg"
+  },
+  "6008": {
+    "nameEn": "",
+    "brandIconUrl": "/images/categories/6.jpeg",
+    "seriesIconUrl": "/images/titles/26.jpeg"
+  },
+  "6009": {
+    "nameEn": "",
+    "brandIconUrl": "/images/categories/9.jpeg",
+    "seriesIconUrl": "/images/titles/16.jpeg"
+  },
+  "6010": {
+    "nameEn": "",
+    "brandIconUrl": "/images/categories/10.jpeg",
+    "seriesIconUrl": "/images/titles/19.jpeg"
   }
 }

@@ -21060,6 +21060,33 @@
     "series": "機動戦士ガンダム SEED"
   },
   {
+    "id": "6007",
+    "nameJp": "MG 1/100 ガンダムベース限定 ガンダムヴィダール [クリアカラー]",
+    "nameEn": "",
+    "partNo": "2869592",
+    "releaseDate": "2026-12-26",
+    "brand": "MG",
+    "series": "機動戦士ガンダム 鉄血のオルフェンズ"
+  },
+  {
+    "id": "6008",
+    "nameJp": "MG 1/100 ガンダムベース限定 ユニコーンガンダム ペルフェクティビリティ Ver.GSF",
+    "nameEn": "",
+    "partNo": "2857414",
+    "releaseDate": "2026-12-12",
+    "brand": "MG",
+    "series": "機動戦士ガンダムUC"
+  },
+  {
+    "id": "6009",
+    "nameJp": "PG UNLEASHED 1/60 νガンダム用 フィン・ファンネル & クリアカラーボディ",
+    "nameEn": "",
+    "partNo": "2869565",
+    "releaseDate": "2026-12",
+    "brand": "PG",
+    "series": "機動戦士ガンダム 逆襲のシャア"
+  },
+  {
     "id": "601",
     "nameJp": "MG 1/100 バスターガンダム",
     "nameEn": "MG 1/100 BUSTER GUNDAM",
@@ -21067,6 +21094,15 @@
     "releaseDate": "2012-09-22",
     "brand": "MG",
     "series": "機動戦士ガンダム SEED"
+  },
+  {
+    "id": "6010",
+    "nameJp": "RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0 [クリアカラー]",
+    "nameEn": "",
+    "partNo": "2845069",
+    "releaseDate": "2026-12-26",
+    "brand": "RG",
+    "series": "機動戦士ガンダム"
   },
   {
     "id": "602",
